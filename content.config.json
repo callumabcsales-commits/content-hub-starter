@@ -1,0 +1,15 @@
+{
+  "name": "Content Hub",
+  "stages": [
+    { "id": "idea", "label": "Idea", "hint": "Saved reels and your own ideas" },
+    { "id": "scripted", "label": "Scripted", "hint": "Script done, waiting to be filmed" },
+    { "id": "filmed", "label": "Filmed", "hint": "Recorded, waiting on the edit" },
+    { "id": "edited", "label": "Edited", "hint": "Edit done, ready to post" },
+    { "id": "posted", "label": "Posted", "hint": "Live" }
+  ],
+  "commentWords": [],
+  "research": {
+    "outlierMultiple": 2,
+    "postsPerCreator": 40
+  }
+}

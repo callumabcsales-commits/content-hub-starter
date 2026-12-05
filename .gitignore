@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.venv/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+# your keys and your data never go to git
+.env*
+!.env.example
+data/*
+!data/.gitkeep

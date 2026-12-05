@@ -1,0 +1,39 @@
+{
+  "name": "content-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Your content, from idea to posted: a board, outlier research and breakdowns, on your own computer.",
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 4300",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 4300",
+    "typecheck": "tsc --noEmit",
+    "doctor": "node scripts/doctor.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "11.10.0",
+    "lucide-react": "0.441.0",
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "7.6.13",
+    "@types/node": "22.19.21",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "autoprefixer": "10.5.0",
+    "postcss": "8.5.26",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.9.3",
+    "vitest": "2.1.9"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true,
+    "esbuild@0.21.5": true
+  }
+}
